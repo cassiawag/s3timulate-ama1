@@ -1,0 +1,55 @@
+LOCUS       BCL11778                 622 aa            linear   INV 29-NOV-2022
+DEFINITION  apical membrane antigen 1 [Plasmodium falciparum].
+ACCESSION   BCL11778
+VERSION     BCL11778.1
+DBSOURCE    accession LC580736.1
+KEYWORDS    .
+SOURCE      Plasmodium falciparum (malaria parasite P. falciparum)
+  ORGANISM  Plasmodium falciparum
+            Eukaryota; Sar; Alveolata; Apicomplexa; Aconoidasida; Haemosporida;
+            Plasmodiidae; Plasmodium; Plasmodium (Laverania).
+REFERENCE   1
+  AUTHORS   Arisue,N., Palacpac,N.M.Q., Ntege,E.H., Yeka,A., Balikagala,B.,
+            Kanoi,B.N., Bougouma,E.C., Tiono,A.B., Nebie,I., Diarra,A.,
+            Houard,S., D'Alessio,F., Leroy,O., Sirima,S.B., Egwang,T.G. and
+            Horii,T.
+  TITLE     African-specific polymorphisms in Plasmodium falciparum serine
+            repeat antigen 5 in Uganda and Burkina Faso clinical samples do not
+            interfere with antibody response to BK-SE36 vaccination
+  JOURNAL   Front Cell Infect Microbiol (2022) In press
+REFERENCE   2  (residues 1 to 622)
+  AUTHORS   Arisue,N. and Palacpac,N.M.Q.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-SEP-2020) Contact:Nobuko Arisue Osaka University,
+            Research Institute for Microbial Diseases; 3-1 Yamada-oka, Suita,
+            Osaka 565-0871, Japan
+FEATURES             Location/Qualifiers
+     source          1..622
+                     /organism="Plasmodium falciparum"
+                     /isolate="106_FU-273-2"
+                     /isolation_source="human blood"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:5833"
+                     /country="Uganda"
+     Protein         1..622
+                     /product="apical membrane antigen 1"
+     Region          1..621
+                     /region_name="PTZ00045"
+                     /note="apical membrane antigen 1; Provisional"
+                     /db_xref="CDD:240241"
+     CDS             1..622
+                     /gene="ama1"
+                     /coded_by="LC580736.1:1..1869"
+ORIGIN
+        1 mrklycvlll safeftymin fgrgqnyweh pyqnsdvyrp inehrehpke yeyplhqeht
+       61 yqqedsgede ntlqhaypid hegaepapqe qnlfssieiv ersnymgnpw teymakydie
+      121 evhgsgirvd lgedaevagt qyrlpsgkcp vfgkgiiien snttfltpva tgnqylkdgg
+      181 fafpptephm spmtldemrh fykdnkyvkn ldeltlcsrh agnmipdndk nsnykypavy
+      241 dyedkkchil yiaaqenngp rycnkdqskr nsmfcfrpak dklfqnytyl sknvvdnwee
+      301 vcprknlena kfglwvdgnc ediphvnefs aidlfecnkl vfelsasdqp kqyeqhltdy
+      361 ekikegfknk nasmiksafl ptgafkadry kshgkgynwg nynretqkce ifnvkptcli
+      421 nnssyiatta lshpievenn fpcslyknei mkeiereskr iklndnddeg nkkiiaprif
+      481 isddkdslkc pcapeivsns tcnffvckcv ekraevtsnn evvvkeeykd eyadipehkp
+      541 tydkmkiiia ssaavavlat ilmvylykrk gnaekydkmd epqdygksns rndemldpea
+      601 sfwgeekras httpvlmekp yy
+//
